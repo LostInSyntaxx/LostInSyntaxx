@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192" fill="none">
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Left Bento Card: Profile -->
+  <rect x="0.5" y="0.5" width="421" height="191" rx="14" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="28" y="34" class="mono" font-size="11" letter-spacing="1.4">
+    <tspan fill="#0969da" font-weight="600">01</tspan>
+    <tspan fill="#57606a"> · PROFILE</tspan>
+  </text>
+  <line x1="28" y1="48" x2="393" y2="48" stroke="#eaeef2" stroke-width="1" />
+
+  <text x="28" y="78" class="mono" font-size="12" fill="#6e7781">role</text>
+  <text x="116" y="78" class="sans" font-size="13" fill="#1f2328">Web &amp; UI Developer</text>
+
+  <text x="28" y="106" class="mono" font-size="12" fill="#6e7781">focus</text>
+  <text x="116" y="106" class="sans" font-size="13" fill="#1f2328">Modern Web · Open Source · Tooling</text>
+
+  <text x="28" y="134" class="mono" font-size="12" fill="#6e7781">editors</text>
+  <text x="116" y="134" class="sans" font-size="13" fill="#1f2328">VS Code · WebStorm · Visual Studio</text>
+
+  <text x="28" y="162" class="mono" font-size="12" fill="#6e7781">system</text>
+  <text x="116" y="162" class="sans" font-size="13" fill="#1f2328">Windows &amp; Linux</text>
+
+  <!-- Right Bento Card: Principles -->
+  <rect x="438.5" y="0.5" width="421" height="191" rx="14" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="466" y="34" class="mono" font-size="11" letter-spacing="1.4">
+    <tspan fill="#0969da" font-weight="600">02</tspan>
+    <tspan fill="#57606a"> · PRINCIPLES</tspan>
+  </text>
+  <line x1="466" y1="48" x2="831" y2="48" stroke="#eaeef2" stroke-width="1" />
+
+  <!-- Item 1 -->
+  <rect x="466" y="65" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="478" y="79" text-anchor="middle" class="mono" font-size="10" fill="#57606a">01</text>
+  <text x="502" y="79" class="sans" font-size="13" fill="#1f2328">Clarity &amp; maintainability over cleverness</text>
+
+  <!-- Item 2 -->
+  <rect x="466" y="105" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="478" y="119" text-anchor="middle" class="mono" font-size="10" fill="#57606a">02</text>
+  <text x="502" y="119" class="sans" font-size="13" fill="#1f2328">Simple, thoughtful solutions to hard problems</text>
+
+  <!-- Item 3 -->
+  <rect x="466" y="145" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="478" y="159" text-anchor="middle" class="mono" font-size="10" fill="#57606a">03</text>
+  <text x="502" y="159" class="sans" font-size="13" fill="#1f2328">Always learning, refining &amp; shipping openly</text>
+</svg>
