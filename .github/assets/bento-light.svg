@@ -1,49 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="218" viewBox="0 0 860 218" fill="none">
+  <defs>
+    <clipPath id="bentoClipL">
+      <rect x="0.5" y="0.5" width="859" height="217" rx="16" />
+    </clipPath>
+  </defs>
+
   <style>
     .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace; }
   </style>
 
-  <!-- Left Bento Card: Profile -->
-  <rect x="0.5" y="0.5" width="421" height="191" rx="14" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
-  <text x="28" y="34" class="mono" font-size="11" letter-spacing="1.4">
-    <tspan fill="#0969da" font-weight="600">01</tspan>
-    <tspan fill="#57606a"> · PROFILE</tspan>
-  </text>
-  <line x1="28" y1="48" x2="393" y2="48" stroke="#eaeef2" stroke-width="1" />
+  <g clip-path="url(#bentoClipL)">
+    <rect x="0.5" y="0.5" width="490" height="217" fill="#ffffff" />
+    <rect x="490.5" y="0.5" width="369" height="217" fill="#fafafa" />
+  </g>
+  <line x1="490" y1="0" x2="490" y2="218" stroke="#e5e5e5" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="859" height="217" rx="16" stroke="#e5e5e5" stroke-width="1" />
 
-  <text x="28" y="78" class="mono" font-size="12" fill="#6e7781">role</text>
-  <text x="116" y="78" class="sans" font-size="13" fill="#1f2328">Web &amp; UI Developer</text>
+  <!-- LEFT: Principles -->
+  <text x="32" y="34" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0a0a0a">PRINCIPLES</text>
+  <text x="458" y="34" text-anchor="end" class="mono" font-size="10" letter-spacing="1.1" fill="#737373">01 — 03</text>
+  <line x1="0" y1="50" x2="490" y2="50" stroke="#e5e5e5" stroke-width="1" />
 
-  <text x="28" y="106" class="mono" font-size="12" fill="#6e7781">focus</text>
-  <text x="116" y="106" class="sans" font-size="13" fill="#1f2328">Modern Web · Open Source · Tooling</text>
+  <g transform="translate(32, 82)">
+    <text x="0" y="0" class="mono" font-size="11" font-weight="600" fill="#737373">01</text>
+    <text x="32" y="0" class="sans" font-size="13.5" font-weight="500" fill="#0a0a0a">Clarity &amp; maintainability over cleverness</text>
+  </g>
+  <line x1="32" y1="104" x2="458" y2="104" stroke="#f0f0f0" stroke-width="1" />
 
-  <text x="28" y="134" class="mono" font-size="12" fill="#6e7781">editors</text>
-  <text x="116" y="134" class="sans" font-size="13" fill="#1f2328">VS Code · WebStorm · Visual Studio</text>
+  <g transform="translate(32, 134)">
+    <text x="0" y="0" class="mono" font-size="11" font-weight="600" fill="#737373">02</text>
+    <text x="32" y="0" class="sans" font-size="13.5" font-weight="500" fill="#0a0a0a">Simple, thoughtful solutions to hard problems</text>
+  </g>
+  <line x1="32" y1="156" x2="458" y2="156" stroke="#f0f0f0" stroke-width="1" />
 
-  <text x="28" y="162" class="mono" font-size="12" fill="#6e7781">system</text>
-  <text x="116" y="162" class="sans" font-size="13" fill="#1f2328">Windows &amp; Linux</text>
+  <g transform="translate(32, 186)">
+    <text x="0" y="0" class="mono" font-size="11" font-weight="600" fill="#737373">03</text>
+    <text x="32" y="0" class="sans" font-size="13.5" font-weight="500" fill="#0a0a0a">Always learning, refining &amp; shipping openly</text>
+  </g>
 
-  <!-- Right Bento Card: Principles -->
-  <rect x="438.5" y="0.5" width="421" height="191" rx="14" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
-  <text x="466" y="34" class="mono" font-size="11" letter-spacing="1.4">
-    <tspan fill="#0969da" font-weight="600">02</tspan>
-    <tspan fill="#57606a"> · PRINCIPLES</tspan>
-  </text>
-  <line x1="466" y1="48" x2="831" y2="48" stroke="#eaeef2" stroke-width="1" />
+  <!-- RIGHT: Environment Spec Sheet -->
+  <text x="522" y="34" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0a0a0a">PROFILE</text>
+  <text x="828" y="34" text-anchor="end" class="mono" font-size="10" letter-spacing="1.1" fill="#737373">SPEC</text>
+  <line x1="490" y1="50" x2="860" y2="50" stroke="#e5e5e5" stroke-width="1" />
 
-  <!-- Item 1 -->
-  <rect x="466" y="65" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-  <text x="478" y="79" text-anchor="middle" class="mono" font-size="10" fill="#57606a">01</text>
-  <text x="502" y="79" class="sans" font-size="13" fill="#1f2328">Clarity &amp; maintainability over cleverness</text>
+  <g transform="translate(522, 80)">
+    <text x="0" y="0" class="mono" font-size="11" fill="#737373">role</text>
+    <text x="76" y="0" class="sans" font-size="13" font-weight="600" fill="#0a0a0a">Web &amp; UI Developer</text>
 
-  <!-- Item 2 -->
-  <rect x="466" y="105" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-  <text x="478" y="119" text-anchor="middle" class="mono" font-size="10" fill="#57606a">02</text>
-  <text x="502" y="119" class="sans" font-size="13" fill="#1f2328">Simple, thoughtful solutions to hard problems</text>
+    <line x1="0" y1="16" x2="306" y2="16" stroke="#ececec" stroke-width="1" />
 
-  <!-- Item 3 -->
-  <rect x="466" y="145" width="24" height="20" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-  <text x="478" y="159" text-anchor="middle" class="mono" font-size="10" fill="#57606a">03</text>
-  <text x="502" y="159" class="sans" font-size="13" fill="#1f2328">Always learning, refining &amp; shipping openly</text>
+    <text x="0" y="38" class="mono" font-size="11" fill="#737373">focus</text>
+    <text x="76" y="38" class="sans" font-size="13" fill="#404040">Web · Open Source · Tooling</text>
+
+    <line x1="0" y1="54" x2="306" y2="54" stroke="#ececec" stroke-width="1" />
+
+    <text x="0" y="76" class="mono" font-size="11" fill="#737373">editors</text>
+    <text x="76" y="76" class="sans" font-size="13" fill="#404040">VS Code · WebStorm · VS</text>
+
+    <line x1="0" y1="92" x2="306" y2="92" stroke="#ececec" stroke-width="1" />
+
+    <text x="0" y="114" class="mono" font-size="11" fill="#737373">system</text>
+    <text x="76" y="114" class="sans" font-size="13" fill="#404040">Windows &amp; Linux</text>
+  </g>
 </svg>

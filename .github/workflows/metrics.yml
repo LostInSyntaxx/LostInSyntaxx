@@ -24,15 +24,15 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
           # Options
-          user: LostInSyntaxx
+          user: Manluxy
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Bangkok
           
           # Aesthetics (Cyberpunk Theme)
-          config_style:_color_text: #e0e0e0
-          config_style_color_background: #0d1117
-          config_style_color_title: #2dd4bf
+          config_style_color_text: "#e0e0e0"
+          config_style_color_background: "#0a0a0a"
+          config_style_color_title: "#fafafa"
           
           # Plugins
           plugin_isocalendar: yes

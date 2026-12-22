@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="28" viewBox="0 0 860 28" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace; }
+  </style>
+  <text x="4" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#fafafa">ANALYTICS</text>
+  <line x1="92" y1="14" x2="778" y2="14" stroke="#262626" stroke-width="1" />
+  <text x="856" y="18" text-anchor="end" class="mono" font-size="10" letter-spacing="1.1" fill="#737373">LIVE STATS</text>
+</svg>
